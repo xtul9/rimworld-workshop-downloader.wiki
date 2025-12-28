@@ -1,7 +1,3 @@
-# License
-
-## Project License
-
 This project is licensed under the **MIT License**.
 
 For the full license text, see the [LICENSE](https://github.com/xtul9/rimworld-workshop-downloader/blob/master/LICENSE) file in the repository root.
