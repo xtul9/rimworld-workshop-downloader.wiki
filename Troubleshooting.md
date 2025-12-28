@@ -138,7 +138,7 @@ sudo apt install nodejs npm
 ### Arch Linux
 
 ```bash
-sudo pacman -S nodejs npm
+sudo pacman -Syu nodejs npm
 ```
 
 Or use a version manager like [nvm](https://github.com/nvm-sh/nvm).
