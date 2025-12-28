@@ -48,7 +48,7 @@ sudo apt install -y \
 ### Arch Linux
 
 ```bash
-sudo pacman -S \
+sudo pacman -Syu \
     webkit2gtk \
     base-devel \
     curl \
