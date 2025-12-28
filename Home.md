@@ -1,7 +1,3 @@
-# Rimworld Workshop Downloader
-
-Desktop application for managing Rimworld mods from Steam Workshop. Built with Tauri on the backend, React on the frontend.
-
 ## Overview
 
 Rimworld Workshop Downloader is a powerful desktop application that helps you manage your Rimworld mods from Steam Workshop. It provides an intuitive interface for downloading, updating, and organizing your mods with advanced features like parallel downloads, automatic backups, and smart mod management.
