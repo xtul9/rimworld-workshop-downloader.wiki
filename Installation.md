@@ -35,7 +35,7 @@ The flake automatically provides:
 ### 1. Clone the repository
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/xtul9/rimworld-workshop-downloader
 cd rimworld-workshop-downloader
 ```
 
