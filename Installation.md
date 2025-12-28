@@ -1,5 +1,3 @@
-# Installation
-
 This guide covers different installation methods for Rimworld Workshop Downloader.
 
 ## Using Nix (Recommended for Nix users)
