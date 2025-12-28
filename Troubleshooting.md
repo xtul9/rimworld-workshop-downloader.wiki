@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Common issues and their solutions.
 
 ## Rust Compilation Error: Missing glib-2.0
