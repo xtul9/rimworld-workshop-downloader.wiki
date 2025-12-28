@@ -1,9 +1,3 @@
-# Architecture
-
-This document describes the technical architecture of Rimworld Workshop Downloader.
-
-## Overview
-
 Rimworld Workshop Downloader is built using Tauri, which combines a Rust backend with a React frontend. The application runs as a single process with no separate backend server.
 
 ## Communication Between Components
